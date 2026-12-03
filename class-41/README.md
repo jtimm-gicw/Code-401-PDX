@@ -10,10 +10,11 @@ Create a native, in-stallable mobile application
   - Discussion
     - React Native
 - Demo
-  - Creating a React Native app
   - What is the difference between React and React Native
+  - Creating a React Native app
 - Code Challenge
   - Mock Interview
+- Discuss project and requirements
 - Lab 41
   - Milestone 1: MVP
     - Create wireframe
@@ -68,6 +69,7 @@ Create a native, in-stallable mobile application
 - [How to Create Your First App](https://docs.expo.dev/tutorial/create-your-first-app/)
 
 Useful Commands:
+
 - `npx expo start` if working solo.
 - `npx expo start --tunnel` if collaborating (somone on another device will run your code).
 
